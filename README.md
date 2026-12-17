@@ -9,10 +9,10 @@ Plain HTML, CSS, and one small JavaScript file.
 - `styles.css` — all styling, including the right-to-left rules for Arabic.
 - `script.js` — language toggle, chart image swapping, section highlighting.
   The config object at the top of this file is the only thing you need to edit.
-- `assets/` — the six chart images (wide and phone versions, both languages)
-  and the self-hosted font files.
+- `assets/` — the twelve chart images (three charts, each in a wide and a phone
+  version, in both languages) and the self-hosted font files.
 - `screenshots/` — how the page looked when it was checked: desktop and phone,
-  English and Arabic.
+  English and Arabic. Kept out of the zip; sent separately.
 
 ## Publish it on GitHub Pages
 
@@ -60,6 +60,11 @@ const SITE = {
 
 The "Repository" link then appears on the pipeline project, and the
 "code is not public yet" line disappears on its own.
+
+The pipeline entry is deliberately one sentence with no figures until that
+repository is public. The figures (raw files, dbt models, quality tests,
+Postgres, CI) and the stage strip that showed them are noted in a comment in
+`index.html`, so they can be restored in one edit when the repository opens.
 
 ## The charts
 

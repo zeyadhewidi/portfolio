@@ -13,8 +13,8 @@ const SITE = {
   const charts = Array.from(document.querySelectorAll('img.chart'));
   const narrow = window.matchMedia('(max-width: 640px)');
   const titles = {
-    en: 'Zeyad Rashad Hewidi — Data analyst',
-    ar: 'زياد رشاد هيويدي — محلل بيانات'
+    en: 'Zeyad Rashad Hewidi · Junior Business Analyst · Data & SQL',
+    ar: 'زياد رشاد هويدي · محلل أعمال مبتدئ · بيانات وSQL'
   };
 
   function pickSrc(img, lang) {
