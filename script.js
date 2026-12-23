@@ -13,8 +13,8 @@ const SITE = {
   const charts = Array.from(document.querySelectorAll('img.chart'));
   const narrow = window.matchMedia('(max-width: 640px)');
   const titles = {
-    en: 'Zeyad Rashad Hewidi · Junior Business Analyst · Data & SQL',
-    ar: 'زياد رشاد هويدي · محلل أعمال مبتدئ · بيانات وSQL'
+    en: 'Zeyad Rashad Hewidi · Junior Business Analyst',
+    ar: 'زياد رشاد هويدي · محلل أعمال مبتدئ'
   };
 
   function pickSrc(img, lang) {
@@ -102,3 +102,4 @@ const SITE = {
     if (platformNote) platformNote.hidden = true;
   }
 })();
+
